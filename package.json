@@ -1,0 +1,30 @@
+{
+  "name": "formferry",
+  "version": "0.1.0",
+  "description": "Privacy form-filling agent: purpose-bound field disclosure with an auditable consent trail, built for the Terminal 3 ADK.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "bin": {
+    "formferry": "./src/cli.js"
+  },
+  "scripts": {
+    "demo": "./demo.sh",
+    "test": "node scripts/smoke-test.mjs",
+    "smoke": "node scripts/smoke-test.mjs"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "terminal3",
+    "privacy",
+    "did",
+    "consent",
+    "forms",
+    "agent"
+  ],
+  "dependencies": {
+    "@terminal3/t3n-sdk": "^5.45.0"
+  }
+}

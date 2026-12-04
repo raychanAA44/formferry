@@ -1,0 +1,19 @@
+# Local dependencies (only needed for the real T3 SDK backend)
+node_modules/
+
+# Environment files may contain a real T3 API key
+.env
+.env.*
+!.env.example
+
+# Mock vault and demo artifacts
+.formferry/
+.formferry-demo/
+stats.json
+*.log
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
+coverage/

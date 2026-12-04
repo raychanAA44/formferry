@@ -1,0 +1,417 @@
+{
+  "generatedAt": "2026-12-04T06:45:17.113Z",
+  "backend": "sdk",
+  "policyVersion": "1.0",
+  "personas": [
+    {
+      "file": "01-maya-chen-demo.json",
+      "label": "Maya Chen-Demo",
+      "did": "did:t3n:148051c455df7f79a33923298542c02cdcf0d4c0",
+      "kind": "agent",
+      "organizationDid": "did:t3n:6f861662ba6118615da75c684e7979db0fdf8712",
+      "enrolledNow": false,
+      "requests": [
+        {
+          "purpose": "hackathon-registration",
+          "skipped": "already in audit log"
+        },
+        {
+          "purpose": "shipping",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064520-bfda105990",
+          "sharedFields": [
+            "name",
+            "phone",
+            "city"
+          ],
+          "withheldCount": 3,
+          "auditSeq": 4
+        }
+      ]
+    },
+    {
+      "file": "02-idris-okafor-demo.json",
+      "label": "Idris Okafor-Demo",
+      "did": "did:t3n:63f18176964f2a6cbdb4ad99f477ea042de6faa4",
+      "kind": "agent",
+      "organizationDid": "did:t3n:6f861662ba6118615da75c684e7979db0fdf8712",
+      "enrolledNow": true,
+      "requests": [
+        {
+          "purpose": "hackathon-registration",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064533-d8f0815bcd",
+          "sharedFields": [
+            "name",
+            "email",
+            "organization",
+            "bio"
+          ],
+          "withheldCount": 2,
+          "auditSeq": 5
+        },
+        {
+          "purpose": "shipping",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064538-87f35bba8f",
+          "sharedFields": [
+            "name",
+            "phone",
+            "city"
+          ],
+          "withheldCount": 3,
+          "auditSeq": 6
+        }
+      ]
+    },
+    {
+      "file": "03-sofia-marques-demo.json",
+      "label": "Sofia Marques-Demo",
+      "did": "did:t3n:5a359f68952fb86c69a7f48c66efc3b705b12665",
+      "kind": "agent",
+      "organizationDid": "did:t3n:6f861662ba6118615da75c684e7979db0fdf8712",
+      "enrolledNow": true,
+      "requests": [
+        {
+          "purpose": "hackathon-registration",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064548-0055f0a00c",
+          "sharedFields": [
+            "name",
+            "email",
+            "organization",
+            "bio"
+          ],
+          "withheldCount": 2,
+          "auditSeq": 7
+        },
+        {
+          "purpose": "shipping",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064552-1dfee62dc5",
+          "sharedFields": [
+            "name",
+            "phone",
+            "city"
+          ],
+          "withheldCount": 3,
+          "auditSeq": 8
+        }
+      ]
+    },
+    {
+      "file": "04-noah-bergstrom-demo.json",
+      "label": "Noah Bergstrom-Demo",
+      "did": "did:t3n:5b45095fb339aee37efbf7854f0ea21f53d44ffe",
+      "kind": "agent",
+      "organizationDid": "did:t3n:6f861662ba6118615da75c684e7979db0fdf8712",
+      "enrolledNow": true,
+      "requests": [
+        {
+          "purpose": "hackathon-registration",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064601-a2ff4a0267",
+          "sharedFields": [
+            "name",
+            "email",
+            "organization",
+            "bio"
+          ],
+          "withheldCount": 2,
+          "auditSeq": 9
+        },
+        {
+          "purpose": "shipping",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064605-c301baaa85",
+          "sharedFields": [
+            "name",
+            "phone",
+            "city"
+          ],
+          "withheldCount": 3,
+          "auditSeq": 10
+        }
+      ]
+    },
+    {
+      "file": "05-priya-raman-demo.json",
+      "label": "Priya Raman-Demo",
+      "did": "did:t3n:98cbc7dc85ced69e3bc17312cb9cbe0d4f6cc2a7",
+      "kind": "agent",
+      "organizationDid": "did:t3n:6f861662ba6118615da75c684e7979db0fdf8712",
+      "enrolledNow": true,
+      "requests": [
+        {
+          "purpose": "hackathon-registration",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064614-3e5b682dec",
+          "sharedFields": [
+            "name",
+            "email",
+            "organization",
+            "bio"
+          ],
+          "withheldCount": 2,
+          "auditSeq": 11
+        },
+        {
+          "purpose": "shipping",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064618-c3161124cd",
+          "sharedFields": [
+            "name",
+            "phone",
+            "city"
+          ],
+          "withheldCount": 3,
+          "auditSeq": 12
+        }
+      ]
+    },
+    {
+      "file": "06-tomasz-nowak-demo.json",
+      "label": "Tomasz Nowak-Demo",
+      "did": "did:t3n:453520462566ca2e565beb71f8cb40e4c3b441bc",
+      "kind": "agent",
+      "organizationDid": "did:t3n:6f861662ba6118615da75c684e7979db0fdf8712",
+      "enrolledNow": true,
+      "requests": [
+        {
+          "purpose": "hackathon-registration",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064626-ac09623d18",
+          "sharedFields": [
+            "name",
+            "email",
+            "organization",
+            "bio"
+          ],
+          "withheldCount": 2,
+          "auditSeq": 13
+        }
+      ]
+    },
+    {
+      "file": "07-amara-diallo-demo.json",
+      "label": "Amara Diallo-Demo",
+      "did": "did:t3n:3ea81edf85664eef6a4c8ec9eef943ffb6d87b39",
+      "kind": "agent",
+      "organizationDid": "did:t3n:6f861662ba6118615da75c684e7979db0fdf8712",
+      "enrolledNow": true,
+      "requests": [
+        {
+          "purpose": "hackathon-registration",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064634-9af1754eb3",
+          "sharedFields": [
+            "name",
+            "email",
+            "organization",
+            "bio"
+          ],
+          "withheldCount": 2,
+          "auditSeq": 14
+        }
+      ]
+    },
+    {
+      "file": "08-lucas-ferreira-demo.json",
+      "label": "Lucas Ferreira-Demo",
+      "did": "did:t3n:f00f11219cf6d794b2886d0aef08171d0f412368",
+      "kind": "agent",
+      "organizationDid": "did:t3n:6f861662ba6118615da75c684e7979db0fdf8712",
+      "enrolledNow": true,
+      "requests": [
+        {
+          "purpose": "hackathon-registration",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064643-eb6229fedc",
+          "sharedFields": [
+            "name",
+            "email",
+            "organization",
+            "bio"
+          ],
+          "withheldCount": 2,
+          "auditSeq": 15
+        }
+      ]
+    },
+    {
+      "file": "09-hana-sato-demo.json",
+      "label": "Hana Sato-Demo",
+      "did": "did:t3n:11b80a707d0bae0e341f305c084d937e38c6fe54",
+      "kind": "agent",
+      "organizationDid": "did:t3n:6f861662ba6118615da75c684e7979db0fdf8712",
+      "enrolledNow": true,
+      "requests": [
+        {
+          "purpose": "hackathon-registration",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064651-9e2a2fb098",
+          "sharedFields": [
+            "name",
+            "email",
+            "organization",
+            "bio"
+          ],
+          "withheldCount": 2,
+          "auditSeq": 16
+        }
+      ]
+    },
+    {
+      "file": "10-elias-haddad-demo.json",
+      "label": "Elias Haddad-Demo",
+      "did": "did:t3n:a053f2a0cc5a05997be6ec9f05e308bf9dfaa0b4",
+      "kind": "agent",
+      "organizationDid": "did:t3n:6f861662ba6118615da75c684e7979db0fdf8712",
+      "enrolledNow": true,
+      "requests": [
+        {
+          "purpose": "hackathon-registration",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064700-d1071beb19",
+          "sharedFields": [
+            "name",
+            "email",
+            "organization",
+            "bio"
+          ],
+          "withheldCount": 2,
+          "auditSeq": 17
+        }
+      ]
+    },
+    {
+      "file": "11-zoe-laurent-demo.json",
+      "label": "Zoe Laurent-Demo",
+      "did": "did:t3n:a75d7732f7663f873c343dc83859868763fdb6ea",
+      "kind": "agent",
+      "organizationDid": "did:t3n:6f861662ba6118615da75c684e7979db0fdf8712",
+      "enrolledNow": true,
+      "requests": [
+        {
+          "purpose": "hackathon-registration",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064708-2076f038be",
+          "sharedFields": [
+            "name",
+            "email",
+            "organization",
+            "bio"
+          ],
+          "withheldCount": 2,
+          "auditSeq": 18
+        }
+      ]
+    },
+    {
+      "file": "12-mateo-alvarez-demo.json",
+      "label": "Mateo Alvarez-Demo",
+      "did": "did:t3n:7331d2d6b1f11f17b7edb688859571662199c848",
+      "kind": "agent",
+      "organizationDid": "did:t3n:6f861662ba6118615da75c684e7979db0fdf8712",
+      "enrolledNow": true,
+      "requests": [
+        {
+          "purpose": "hackathon-registration",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064717-10dd609482",
+          "sharedFields": [
+            "name",
+            "email",
+            "organization",
+            "bio"
+          ],
+          "withheldCount": 2,
+          "auditSeq": 19
+        }
+      ]
+    },
+    {
+      "file": "13-nia-thompson-demo.json",
+      "label": "Nia Thompson-Demo",
+      "did": "did:t3n:63710fec46485d93e03174631567800fad442c5b",
+      "kind": "agent",
+      "organizationDid": "did:t3n:6f861662ba6118615da75c684e7979db0fdf8712",
+      "enrolledNow": true,
+      "requests": [
+        {
+          "purpose": "hackathon-registration",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064725-a7ef12e32c",
+          "sharedFields": [
+            "name",
+            "email",
+            "organization",
+            "bio"
+          ],
+          "withheldCount": 2,
+          "auditSeq": 20
+        }
+      ]
+    },
+    {
+      "file": "14-ravi-kapoor-demo.json",
+      "label": "Ravi Kapoor-Demo",
+      "did": "did:t3n:9f5aee2c65698176e58ed4914ad4e2d7491806bf",
+      "kind": "agent",
+      "organizationDid": "did:t3n:6f861662ba6118615da75c684e7979db0fdf8712",
+      "enrolledNow": true,
+      "requests": [
+        {
+          "purpose": "hackathon-registration",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064734-35f7d2c652",
+          "sharedFields": [
+            "name",
+            "email",
+            "organization",
+            "bio"
+          ],
+          "withheldCount": 2,
+          "auditSeq": 21
+        }
+      ]
+    },
+    {
+      "file": "15-freya-lindqvist-demo.json",
+      "label": "Freya Lindqvist-Demo",
+      "did": "did:t3n:ef53cf78ca8442775fea3eaf20749f27ccdc87dd",
+      "kind": "agent",
+      "organizationDid": "did:t3n:6f861662ba6118615da75c684e7979db0fdf8712",
+      "enrolledNow": true,
+      "requests": [
+        {
+          "purpose": "hackathon-registration",
+          "decision": "partial",
+          "disclosureId": "disc-20261204T064743-e02642423b",
+          "sharedFields": [
+            "name",
+            "email",
+            "organization",
+            "bio"
+          ],
+          "withheldCount": 2,
+          "auditSeq": 22
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "personaFixtures": 15,
+    "identitiesEnrolledNow": 14,
+    "identitiesReused": 1,
+    "requestsProcessedNow": 19,
+    "requestsSkippedExisting": 1,
+    "byPurpose": {
+      "shipping": 5,
+      "hackathon-registration": 14
+    },
+    "personasSeeded": 15,
+    "identitiesInRegistry": 16,
+    "auditRecordsForPersonas": 20
+  }
+}

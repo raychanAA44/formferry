@@ -1,0 +1,6 @@
+{
+  "requester": "Example Shipping Co",
+  "purpose": "shipping",
+  "requestedFields": ["name", "email", "phone", "city", "organization", "bio"],
+  "reason": "Deliver the fictional demo prize to Alex Demo."
+}

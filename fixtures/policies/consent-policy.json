@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "updatedAt": "2026-12-04T00:00:00.000Z",
+  "purposes": {
+    "hackathon-registration": {
+      "description": "Register an attendee for an event and print a badge.",
+      "allowedFields": ["name", "email", "organization", "bio"],
+      "deniedFields": {
+        "phone": "A phone number is not required for event registration.",
+        "city": "A city is not required for event registration."
+      }
+    },
+    "shipping": {
+      "description": "Deliver a physical item to the profile owner.",
+      "allowedFields": ["name", "phone", "city"],
+      "deniedFields": {
+        "email": "Email is not required to deliver a physical item.",
+        "organization": "An organization is not required to deliver a physical item.",
+        "bio": "A bio is not required to deliver a physical item."
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "requester": "Example Hackathon Desk",
+  "purpose": "hackathon-registration",
+  "requestedFields": ["name", "email", "phone", "city", "organization", "bio"],
+  "reason": "Register Alex Demo for the fictional demo hackathon and print a badge."
+}

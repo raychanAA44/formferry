@@ -1,0 +1,8 @@
+{
+  "name": "Alex Demo",
+  "email": "alex.demo@example.com",
+  "phone": "+1-555-0100",
+  "city": "Example City",
+  "organization": "Example Works",
+  "bio": "Fictional profile used only for FormFerry demos and tests."
+}
