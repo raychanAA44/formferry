@@ -1,0 +1,68 @@
+$ formferry enroll --profile fixtures/profiles/alex-demo.json
+[MOCK MODE] Using a local JSON vault at /data/home/t3-formferry/video/work/data/store.json. No Terminal 3 network calls are made.
+[MOCK MODE] Set FORMFERRY_BACKEND=sdk and T3N_API_KEY to use the real T3N SDK.
+Enrolled Alex Demo
+  DID:     did:t3n:mock:573c0c7753854625b19cbdc5eee2352c
+  Storage: local JSON vault at /data/home/t3-formferry/video/work/data/store.json
+  Fields:  name, email, phone, city, organization, bio
+  Profile source: /data/home/t3-formferry/fixtures/profiles/alex-demo.json
+
+$ formferry request --request fixtures/requests/hackathon-registration.json
+[MOCK MODE] Using a local JSON vault at /data/home/t3-formferry/video/work/data/store.json. No Terminal 3 network calls are made.
+[MOCK MODE] Set FORMFERRY_BACKEND=sdk and T3N_API_KEY to use the real T3N SDK.
+Disclosure disc-20261205T071627-841b74a70b
+  Requester: Example Hackathon Desk
+  Purpose:   hackathon-registration - Register an attendee for an event and print a badge.
+  Subject:   did:t3n:mock:573c0c7753854625b19cbdc5eee2352c
+  Shared (4): name, email, organization, bio
+  Withheld (2): phone - A phone number is not required for event registration.; city - A city is not required for event registration.
+  Decision:  partial
+  Released data:
+    {
+      "name": "Alex Demo",
+      "email": "alex.demo@example.com",
+      "organization": "Example Works",
+      "bio": "Fictional profile used only for FormFerry demos and tests."
+    }
+  Disclosure JSON: /data/home/t3-formferry/video/work/data/disclosures/disc-20261205T071627-841b74a70b.json
+  Receipt:         /data/home/t3-formferry/video/work/data/receipts/rcpt-20261205T071627-841b74a70b.json
+  Consent record:  consent-20261205T071627-841b74a70b (seq 1)
+
+$ formferry request --request fixtures/requests/shipping.json
+[MOCK MODE] Using a local JSON vault at /data/home/t3-formferry/video/work/data/store.json. No Terminal 3 network calls are made.
+[MOCK MODE] Set FORMFERRY_BACKEND=sdk and T3N_API_KEY to use the real T3N SDK.
+Disclosure disc-20261205T071627-7dbf7deac8
+  Requester: Example Shipping Co
+  Purpose:   shipping - Deliver a physical item to the profile owner.
+  Subject:   did:t3n:mock:573c0c7753854625b19cbdc5eee2352c
+  Shared (3): name, phone, city
+  Withheld (3): email - Email is not required to deliver a physical item.; organization - An organization is not required to deliver a physical item.; bio - A bio is not required to deliver a physical item.
+  Decision:  partial
+  Released data:
+    {
+      "name": "Alex Demo",
+      "phone": "+1-555-0100",
+      "city": "Example City"
+    }
+  Disclosure JSON: /data/home/t3-formferry/video/work/data/disclosures/disc-20261205T071627-7dbf7deac8.json
+  Receipt:         /data/home/t3-formferry/video/work/data/receipts/rcpt-20261205T071627-7dbf7deac8.json
+  Consent record:  consent-20261205T071627-7dbf7deac8 (seq 2)
+
+$ formferry audit
+[MOCK MODE] Using a local JSON vault at /data/home/t3-formferry/video/work/data/store.json. No Terminal 3 network calls are made.
+[MOCK MODE] Set FORMFERRY_BACKEND=sdk and T3N_API_KEY to use the real T3N SDK.
+Audit log (2 records)
+
+1. 2026-12-05T07:16:27.514Z consent-20261205T071627-841b74a70b [partial]
+   Requester: Example Hackathon Desk
+   Purpose:   hackathon-registration
+   Shared:    name, email, organization, bio
+   Withheld:  phone - A phone number is not required for event registration.; city - A city is not required for event registration.
+   Files:     disclosures/disc-20261205T071627-841b74a70b.json, receipts/rcpt-20261205T071627-841b74a70b.json
+
+2. 2026-12-05T07:16:27.538Z consent-20261205T071627-7dbf7deac8 [partial]
+   Requester: Example Shipping Co
+   Purpose:   shipping
+   Shared:    name, phone, city
+   Withheld:  email - Email is not required to deliver a physical item.; organization - An organization is not required to deliver a physical item.; bio - A bio is not required to deliver a physical item.
+   Files:     disclosures/disc-20261205T071627-7dbf7deac8.json, receipts/rcpt-20261205T071627-7dbf7deac8.json

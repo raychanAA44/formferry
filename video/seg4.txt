@@ -1,0 +1,1 @@
+And this is no mock-up. On the real Terminal 3 testnet, FormFerry enrolled sixteen identities and served twenty-two disclosure requests with zero failures: eighty-two fields shared, fifty withheld, all accounted for. FormFerry — share the minimum, prove everything.

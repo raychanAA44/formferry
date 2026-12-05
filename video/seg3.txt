@@ -1,0 +1,1 @@
+Here is the same profile, two different requests. A hackathon registration receives name, email, organisation and bio — never phone or city. A shipping request receives name, phone and city — and nothing else. Every disclosure appends a consent record to the audit log.

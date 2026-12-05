@@ -1,0 +1,1 @@
+FormFerry flips that around. Your profile is stored once in a private Terminal 3 vault, under your decentralised identity. When a third party asks for your data, FormFerry builds the smallest package the purpose allows — withholding everything else.
